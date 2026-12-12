@@ -11,12 +11,9 @@
       (function () {
         var theme;
         try { theme = localStorage.getItem("theme"); } catch (e) {}
-        if (!theme) {
-          theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        }
         if (theme === "dark") {
           document.documentElement.classList.add("dark");
-          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#1c1c1f");
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#1c1b18");
         }
       })();
     </script>

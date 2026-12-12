@@ -13,7 +13,7 @@ const ThemeToggle = () => {
     root.classList.toggle("dark", theme === "dark");
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", theme === "dark" ? "#1c1c1f" : "#ffffff");
+      ?.setAttribute("content", theme === "dark" ? "#1c1b18" : "#ffffff");
   }, [theme]);
 
   const toggle = () => {

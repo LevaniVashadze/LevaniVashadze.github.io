@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" preserveAspectRatio="none">
+  <defs>
+    <filter id="soften" x="-10%" y="-50%" width="120%" height="200%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".005 .024" numOctaves="3" seed="16" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="65" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation="12 6"/>
+    </filter>
+    <radialGradient id="fade">
+      <stop stop-color="white"/>
+      <stop offset=".45" stop-color="white" stop-opacity=".75"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g filter="url(#soften)" fill="url(#fade)">
+    <ellipse cx="420" cy="110" rx="400" ry="35"/>
+    <ellipse cx="670" cy="94" rx="490" ry="22"/>
+    <ellipse cx="850" cy="83" rx="300" ry="60" opacity=".65"/>
+    <ellipse cx="300" cy="116" rx="220" ry="63" opacity=".6"/>
+  </g>
+</svg>

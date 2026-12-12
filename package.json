@@ -10,7 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
     "@fontsource/firago": "^5.2.5",
+    "@fontsource/vt323": "^5.3.1",
     "@preline/collapse": "^2.0.2",
     "@preline/dropdown": "^2.0.2",
     "i18next": "^23.10.0",

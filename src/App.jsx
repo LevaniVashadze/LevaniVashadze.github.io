@@ -18,11 +18,6 @@ function App() {
 
   return (
     <Suspense fallback={<div className="loading-screen">{t("loading")}</div>}>
-      <div className="backdrop" aria-hidden="true">
-        <span />
-        <span />
-        <span />
-      </div>
       <Navbar />
       <main>
         <Home />

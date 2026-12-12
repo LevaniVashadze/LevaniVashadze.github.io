@@ -50,7 +50,7 @@ const Navbar = () => {
 
   return (
     <header className="site-header">
-      <nav ref={navRef} className="nav glass" aria-label={t("a11y.nav")}>
+      <nav ref={navRef} className="nav shell" aria-label={t("a11y.nav")}>
         <Link
           to="Home"
           href="#Home"
@@ -60,10 +60,14 @@ const Navbar = () => {
           onClick={handleWordmarkClick}
           aria-label="Levani Vashadze"
         >
-          {showEasterEgg ? (completeEasterEgg ? "67" : "6") : "Levani Vashadze"}
+          {showEasterEgg ? (completeEasterEgg ? "67" : "6") : "LV"}
         </Link>
 
-        <div ref={linksRef} id="nav-links" className={`nav-links${open ? " is-open" : ""}`}>
+        <div
+          ref={linksRef}
+          id="nav-links"
+          className={`nav-links${open ? " is-open" : ""}`}
+        >
           {navItems.map((item) => (
             <Link
               key={item.to}

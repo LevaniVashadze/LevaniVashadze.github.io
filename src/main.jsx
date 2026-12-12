@@ -1,3 +1,6 @@
+import "@fontsource/vt323/latin-400.css";
+import "@fontsource-variable/space-grotesk/index.css";
+import "@fontsource-variable/inter/index.css";
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
