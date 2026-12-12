@@ -2,6 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 
+/* FiraGO subsets for the Georgian translation and its Latin product names. */
+@font-face {
+  font-family: "FiraGO";
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/firago-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "FiraGO";
+  font-weight: 500;
+  font-display: swap;
+  src: url("./fonts/firago-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "FiraGO";
+  font-weight: 700;
+  font-display: swap;
+  src: url("./fonts/firago-700.woff2") format("woff2");
+}
+
 /* ---------- Theme ---------- */
 
 :root {
@@ -349,7 +369,7 @@ img {
       rgb(59 62 76 / 4%) 68%,
       transparent 92%
     ),
-    url(/mountains.png);
+    url(/mountains.webp);
   background-position: center bottom;
   background-size: 100% 100%;
   background-repeat: no-repeat;
@@ -364,7 +384,7 @@ img {
   background: var(--bg);
 }
 .dark .peaks {
-  background-image: url(/mountains.png);
+  background-image: url(/mountains.webp);
   filter: invert(1) grayscale(1) brightness(3.5);
   mix-blend-mode: screen;
   mask-image: linear-gradient(transparent 38%, black 64%);
@@ -880,27 +900,6 @@ html.dark .company-logo img {
 
 /* ---------- Motion ---------- */
 
-.hero-intro > * {
-  animation: rise 700ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-}
-
-.hero-intro > :nth-child(2) {
-  animation-delay: 60ms;
-}
-.hero-intro > :nth-child(3) {
-  animation-delay: 120ms;
-}
-.hero-intro > :nth-child(4) {
-  animation-delay: 180ms;
-}
-
-@keyframes rise {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-}
-
 @keyframes slide-in {
   from {
     transform: translateY(16px);
@@ -1079,7 +1078,7 @@ html.dark .company-logo img {
     content: "";
     position: absolute;
     inset: 0 35% 0 0;
-    background: url(/mountains.png) left bottom / 340% 100% no-repeat;
+    background: url(/mountains.webp) left bottom / 340% 100% no-repeat;
     filter: invert(1) brightness(1.85) invert(1);
     mask-image: linear-gradient(to right, black 52%, transparent);
   }

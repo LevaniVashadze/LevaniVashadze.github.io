@@ -5,7 +5,7 @@ import { ArrowUpRight } from "./Icons";
 const projects = [
   {
     title: "Good Morning Tech",
-    image: "/gmt.png",
+    image: "/gmt.webp",
     link: "https://goodmorningtech.news/",
     github: "https://github.com/goodmornintech/goodmorningtech",
     description: "project1Description",
@@ -23,7 +23,7 @@ const projects = [
   */
   {
     title: "ViralBuilder",
-    image: "/shopviral.png",
+    image: "/shopviral.webp",
     link: "https://viralbuilder.io/",
     description: "project3Description",
     client: true,
@@ -32,7 +32,7 @@ const projects = [
   },
   {
     title: "Pravus",
-    image: "/pravus.png",
+    image: "/pravus.webp",
     example: "https://www.youtube.com/shorts/QklJzGrvsvU",
     description: "project4Description",
     client: true,
@@ -41,7 +41,7 @@ const projects = [
   },
   {
     title: "Chat Video Generator",
-    image: "/chat.png",
+    image: "/chat.webp",
     example: "https://www.youtube.com/shorts/_vRGCAJmMZw",
     description: "project5Description",
     client: true,
@@ -69,7 +69,7 @@ const Work = () => {
                   tabIndex={-1}
                   aria-hidden="true"
                 >
-                  <img src={project.image} alt="" loading="lazy" />
+                  <img src={project.image} alt="" loading="lazy" decoding="async" />
                 </a>
 
                 <div className="project-body">
