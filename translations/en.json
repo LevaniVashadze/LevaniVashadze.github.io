@@ -1,36 +1,37 @@
 {
   "location": "Tbilisi, Georgia",
-  "intro": "I build web applications, automate workflows, and turn complex data into useful reports.",
+  "intro": "I build software and explore how software gets built. Currently experimenting with AI agents, developer tools and the limits of what one engineer can ship.",
   "loading": "Loading...",
   "about": "About",
   "experience": "Experience",
   "work": "Projects",
   "contact": "Contact",
-  "role": "Software Engineer",
+  "role": "AI-Native Software Engineer",
   "viewProjects": "View projects",
   "getInTouch": "Get in touch",
   "workOn": "What I work on",
   "area": {
     "web": {
-      "title": "Web applications",
-      "text": "Building and running products for clients and online communities."
+      "title": "Product engineering",
+      "text": "Taking products from an initial idea through architecture, development, deployment and iteration."
     },
     "data": {
-      "title": "Data and reporting",
-      "text": "Tuning slow queries, building reports and moving data between systems."
+      "title": "Data engineering",
+      "text": "Optimizing database performance, building reporting systems and making complex data easier to work with."
     },
     "automation": {
-      "title": "Automation and AI",
-      "text": "Writing scrapers, background workers and video tools that use AI."
+      "title": "AI and automation",
+      "text": "Building tools that combine AI models, APIs and background workers to automate entire workflows."
     }
   },
-  "aboutText": "I'm a software engineer based in Tbilisi, Georgia. In the age of AI, code is cheap. Engineering isn't. That's the part I focus on.",
+  "aboutText": "I'm a software engineer based in Tbilisi, Georgia. I use AI agents to build, experiment and ship independently.",
+  "aboutFocus": "Code is getting cheaper. Knowing what to build, how to architect it and when to rethink it is becoming more valuable. That's the part of engineering I'm most interested in.",
   "skillData": "Data",
   "skillBackend": "Backend",
   "skillFrontend": "Frontend",
   "skillInfra": "Infrastructure",
-  "skillAi": "AI",
-  "skillAiItems": "LLM APIs, RAG, tool calling, voice generation, AI-assisted development",
+  "skillAi": "AI & Agents",
+  "skillAiItems": "LLM APIs, RAG, tool calling, AI coding agents, agent orchestration, voice generation",
   "currentRole": "May 2026 – Present",
   "experienceRole": "Junior PL/SQL Developer / Reporting Specialist",
   "experienceSummary": "I develop and maintain Oracle PL/SQL reports used across the bank's operations.",
@@ -41,12 +42,13 @@
   ],
   "liveSite": "Live site",
   "watchExample": "Watch example",
-  "project1Description": "Subscribers get a personalized tech news digest by email every morning. I helped build the backend, the scheduled email delivery, the frontend and the editorial CMS.",
+  "project1Description": "I helped build a personalized tech newsletter, working across the editorial CMS, backend, frontend and automated daily email delivery.",
   "project2Description": "Gamers build profile pages around their favorite games and share them with others. I work across the whole stack.",
-  "project3Description": "A platform for a community of over 10,000 TikTok creators. I maintain and deploy it, along with the scrapers that collect TikTok data and the workers that process it.",
-  "project4Description": "A tool that turns a script into a captioned short-form video with voiceover, an intro card and animated cuts. Videos made with it have reached millions of views.",
-  "project5Description": "Generates iMessage-style videos from multi-character scripts. It renders the chat, creates the AI voices, syncs the timing and edits the final video automatically.",
-  "contactText": "For projects, roles or questions, email me or use the form.",
+  "project3Description": "I maintain the platform and data infrastructure behind a community of 10,000+ TikTok creators, including automated data collection, background processing and production deployments.",
+  "codevibeDescription": "Would you write code for fun while an AI agent writes it for work? I built CodeVibe as an experiment to find out. Players tackle short tickets in a codebase that evolves with every fix. Python and all the checks run in the browser.",
+  "project4Description": "I built an automated video production pipeline that turns scripts into finished short-form videos using AI voice generation, synchronized captions and programmatic editing. Videos produced with it have reached millions of views.",
+  "project5Description": "I automated the production of conversational videos, combining multi-character AI voice generation, chat rendering and precise audio synchronization into a single workflow.",
+  "contactText": "Have an interesting problem to solve, a product to build or an engineering role in mind? I'd love to hear about it.",
   "email": "Email",
   "subject": "Subject",
   "message": "Message",
@@ -63,9 +65,8 @@
   "skillLanguagesItems": "Georgian, German, English",
   "freelanceRole": "Software Engineer",
   "freelanceMeta": "Freelance · 2022 – 2026",
-  "freelanceSummary": "I built web applications, automation tools and integrations for clients.",
+  "freelanceSummary": "I worked directly with clients to turn business problems into software, taking responsibility for architecture, implementation, deployment and ongoing maintenance.",
   "freelanceResponsibilities": [
-    "Working directly with clients, from first requirements to deployment and ongoing maintenance.",
     "Building and maintaining a platform for a community of over 10,000 TikTok creators.",
     "Integrating payment providers with business and accounting systems.",
     "Building video automation tools whose videos reached millions of views."

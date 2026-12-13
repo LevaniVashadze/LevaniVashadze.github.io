@@ -31,6 +31,15 @@ const projects = [
     stack: "Next.js · FastAPI · Celery · Redis",
   },
   {
+    title: "CodeVibe",
+    image: "/codevibe.png",
+    imageRatio: "1200 / 630",
+    link: "https://codevibe.gamefolio.me/",
+    description: "codevibeDescription",
+    year: 2026,
+    stack: "React · TypeScript · Pyodide · Monaco",
+  },
+  {
     title: "Pravus",
     image: "/pravus.webp",
     example: "https://www.youtube.com/shorts/QklJzGrvsvU",
@@ -69,7 +78,13 @@ const Work = () => {
                   tabIndex={-1}
                   aria-hidden="true"
                 >
-                  <img src={project.image} alt="" loading="lazy" decoding="async" />
+                  <img
+                    src={project.image}
+                    style={{ aspectRatio: project.imageRatio }}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </a>
 
                 <div className="project-body">

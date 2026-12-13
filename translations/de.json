@@ -1,36 +1,37 @@
 {
   "location": "Tiflis, Georgien",
-  "intro": "Ich entwickle Webanwendungen, automatisiere Abläufe und erstelle verständliche Berichte aus komplexen Daten.",
+  "intro": "Ich entwickle Software und erforsche, wie sie entsteht. Gerade experimentiere ich mit KI-Agenten und Entwicklertools und teste, wie viel ich allein auf die Beine stellen kann.",
   "loading": "Lädt...",
   "about": "Über mich",
   "experience": "Berufserfahrung",
   "work": "Projekte",
   "contact": "Kontakt",
-  "role": "Softwareentwickler",
+  "role": "AI-Native Software Engineer",
   "viewProjects": "Projekte ansehen",
   "getInTouch": "Kontakt aufnehmen",
   "workOn": "Woran ich arbeite",
   "area": {
     "web": {
-      "title": "Webanwendungen",
-      "text": "Produkte für Kunden und Online-Communities entwickeln und betreiben."
+      "title": "Produktentwicklung",
+      "text": "Ich begleite Produkte von der ersten Idee über Architektur und Entwicklung bis zum Launch und entwickle sie danach weiter."
     },
     "data": {
-      "title": "Daten und Reporting",
-      "text": "Langsame Abfragen optimieren, Berichte erstellen und Daten zwischen Systemen migrieren."
+      "title": "Data Engineering",
+      "text": "Ich optimiere Datenbanken, entwickle Berichtssysteme und erleichtere die Arbeit mit komplexen Daten."
     },
     "automation": {
-      "title": "Automatisierung und KI",
-      "text": "Scraper, Hintergrund-Worker und KI-gestützte Videotools schreiben."
+      "title": "KI und Automatisierung",
+      "text": "Ich kombiniere KI-Modelle, APIs und Hintergrundprozesse, um ganze Arbeitsabläufe zu automatisieren."
     }
   },
-  "aboutText": "Ich bin Softwareentwickler in Tiflis, Georgien. Im Zeitalter von KI ist Code billig. Engineering nicht. Darauf konzentriere ich mich.",
+  "aboutText": "Ich bin Softwareentwickler in Tiflis, Georgien. Mit KI-Agenten kann ich selbstständig Ideen ausprobieren, Produkte entwickeln und veröffentlichen.",
+  "aboutFocus": "Code zu schreiben wird günstiger. Umso wichtiger wird die Frage, was man bauen sollte, welche Architektur dazu passt und wann man den Ansatz überdenken muss. Dieser Teil der Softwareentwicklung interessiert mich am meisten.",
   "skillData": "Daten",
   "skillBackend": "Backend",
   "skillFrontend": "Frontend",
   "skillInfra": "Infrastruktur",
-  "skillAi": "KI",
-  "skillAiItems": "LLM-APIs, RAG, Tool Calling, Sprachgenerierung, KI-gestützte Entwicklung",
+  "skillAi": "KI & Agenten",
+  "skillAiItems": "LLM-APIs, RAG, Tool Calling, KI-Coding-Agenten, Agentenorchestrierung, Sprachsynthese",
   "currentRole": "Mai 2026 – heute",
   "experienceRole": "Junior PL/SQL Developer / Reporting Specialist",
   "experienceSummary": "Ich entwickle und betreue Oracle-PL/SQL-Berichte, die im gesamten Bankbetrieb verwendet werden.",
@@ -41,12 +42,13 @@
   ],
   "liveSite": "Live-Seite",
   "watchExample": "Beispiel ansehen",
-  "project1Description": "Abonnenten bekommen jeden Morgen eine personalisierte Tech-News-Zusammenfassung per E-Mail. Ich habe am Backend, am geplanten E-Mail-Versand, am Frontend und am Redaktions-CMS mitgearbeitet.",
+  "project1Description": "Ich habe an einem personalisierten Tech-Newsletter mitgearbeitet, vom Redaktions-CMS über Backend und Frontend bis zum automatisierten täglichen E-Mail-Versand.",
   "project2Description": "Gamer erstellen Profilseiten rund um ihre Lieblingsspiele und teilen sie mit anderen. Ich arbeite am gesamten Stack.",
-  "project3Description": "Eine Plattform für eine Community von über 10.000 TikTok-Creators. Ich betreue und deploye sie, zusammen mit den Scrapern, die TikTok-Daten sammeln, und den Workern, die sie verarbeiten.",
-  "project4Description": "Ein Tool, das aus einem Skript ein untertiteltes Kurzvideo mit Voiceover, Intro und animierten Schnitten macht. Die damit erstellten Videos haben Millionen Aufrufe erreicht.",
-  "project5Description": "Erzeugt Videos im iMessage-Stil aus Dialogskripten mit mehreren Figuren. Das Tool rendert den Chat, erzeugt die KI-Stimmen, synchronisiert das Timing und schneidet das fertige Video automatisch.",
-  "contactText": "Für Projekte, Stellen oder Fragen schreib mir eine E-Mail oder nutze das Formular.",
+  "project3Description": "Ich betreue die Plattform und die Dateninfrastruktur für eine Community von über 10.000 TikTok-Creators. Dazu gehören die automatisierte Datenerfassung, die Verarbeitung im Hintergrund und das Einspielen neuer Versionen.",
+  "codevibeDescription": "Würdest du zum Spaß programmieren, während ein KI-Agent den Code für deine Arbeit schreibt? Um das herauszufinden, habe ich CodeVibe als Experiment entwickelt. Spieler lösen kurze Aufgaben in einer Codebasis, die sich mit jeder Lösung verändert. Python und alle Tests laufen im Browser.",
+  "project4Description": "Ich habe die Produktion von Kurzvideos automatisiert. Aus einem Skript entsteht mit KI-Stimmen, synchronisierten Untertiteln und automatischem Schnitt ein fertiges Video. Die so produzierten Videos wurden millionenfach angesehen.",
+  "project5Description": "Ich habe die Produktion von Chatvideos automatisiert. Das Tool erzeugt für jede Figur eine eigene KI-Stimme, stellt den Chat dar und stimmt jede Nachricht genau auf den Ton ab.",
+  "contactText": "Hast du ein spannendes Problem, eine Produktidee oder eine Stelle in der Softwareentwicklung zu besetzen? Ich freue mich auf deine Nachricht.",
   "email": "E-Mail",
   "subject": "Betreff",
   "message": "Nachricht",
@@ -63,9 +65,8 @@
   "skillLanguagesItems": "Georgisch, Deutsch, Englisch",
   "freelanceRole": "Softwareentwickler",
   "freelanceMeta": "Freiberuflich · 2022 – 2026",
-  "freelanceSummary": "Ich habe Webanwendungen, Automatisierungstools und Integrationen für Kunden entwickelt.",
+  "freelanceSummary": "Gemeinsam mit meinen Kunden habe ich Software für konkrete Geschäftsprobleme entwickelt. Ich war für Architektur, Umsetzung, Deployment und laufende Wartung verantwortlich.",
   "freelanceResponsibilities": [
-    "Direkte Zusammenarbeit mit Kunden, von den ersten Anforderungen bis zum Deployment und zur laufenden Wartung.",
     "Entwicklung und Betreuung einer Plattform für eine Community von über 10.000 TikTok-Creators.",
     "Integration von Zahlungsanbietern in Geschäfts- und Buchhaltungssysteme.",
     "Entwicklung von Videoautomatisierungstools, deren Videos Millionen Aufrufe erreicht haben."
