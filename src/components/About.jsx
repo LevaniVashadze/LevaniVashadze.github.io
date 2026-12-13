@@ -19,6 +19,7 @@ const About = () => {
         <h2 className="section-label">{t("about")}</h2>
         <div className="section-body reveal">
           <p className="lead">{t("aboutText")}</p>
+          <p className="lead">{t("aboutFocus")}</p>
           <dl className="skills">
             {skillGroups.map((group) => (
               <div key={group.label}>

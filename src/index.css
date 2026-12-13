@@ -630,6 +630,10 @@ section[tabindex="-1"]:focus {
   line-height: 1.7;
 }
 
+.lead + .lead {
+  margin-top: 1em;
+}
+
 /* One grid for the whole list, so the label column fits the longest label in any language. */
 .skills {
   display: grid;
